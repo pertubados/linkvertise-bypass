@@ -6,7 +6,7 @@
 
 CLI em Python que automatiza o fluxo de acesso do Linkvertise e devolve a URL final. Open source, feita para a **Competição dos Devs da CodeNexus**.
 
-[Comunidade CodeNexus](https://discord.gg/codenexus) · [Repositório](https://github.com/SEU-USUARIO/linkvertise-bypass)
+[Comunidade CodeNexus](https://discord.gg/codenexus) · [Repositório](https://github.com/pertubados/linkvertise-bypass)
 
 </div>
 
@@ -43,7 +43,7 @@ CLI em Python que automatiza o fluxo de acesso do Linkvertise e devolve a URL fi
 Você precisa de **Python 3.10+** e `pip`. O navegador só é necessário se quiser usar a engine de fallback.
 
 ```bash
-git clone https://github.com/SEU-USUARIO/linkvertise-bypass.git
+git clone https://github.com/pertubados/linkvertise-bypass.git
 cd linkvertise-bypass
 pip install -r requirements.txt
 ```
