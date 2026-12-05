@@ -4,9 +4,9 @@
 
 **Cola o link do Linkvertise. Recebe o link de destino.**
 
-CLI em Python que automatiza o fluxo de acesso do Linkvertise e devolve a URL final. Open source, feita para a **Competição dos Devs da CodeNexus**.
+CLI em Python que automatiza o fluxo de acesso do Linkvertise e devolve a URL final. Projeto open source.
 
-[Comunidade CodeNexus](https://discord.gg/codenexus) · [Repositório](https://github.com/pertubados/linkvertise-bypass)
+Python · CLI · GraphQL · Open source
 
 </div>
 
